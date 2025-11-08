@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+             version="3.2">
+    <persistence-unit name="default">
+
+        <class>org.cours.backendejb.entities.Article</class>
+        <class>org.cours.backendejb.entities.AssoCompteCaisse</class>
+        <class>org.cours.backendejb.entities.AssoReportTransat</class>
+        <class>org.cours.backendejb.entities.Boutique</class>
+        <class>org.cours.backendejb.entities.Caisse</class>
+        <class>org.cours.backendejb.entities.Casquette</class>
+        <class>org.cours.backendejb.entities.Catalogue</class>
+        <class>org.cours.backendejb.entities.CategorieTransaction</class>
+        <class>org.cours.backendejb.entities.Client</class>
+        <class>org.cours.backendejb.entities.Collaborateur</class>
+        <class>org.cours.backendejb.entities.Compte</class>
+        <class>org.cours.backendejb.entities.Conge</class>
+        <class>org.cours.backendejb.entities.ContratTravail</class>
+        <class>org.cours.backendejb.entities.DetailVente</class>
+        <class>org.cours.backendejb.entities.DetailProduit</class>
+        <class>org.cours.backendejb.entities.Employer</class>
+        <class>org.cours.backendejb.entities.Facture</class>
+        <class>org.cours.backendejb.entities.Famille</class>
+        <class>org.cours.backendejb.entities.HistoriqueDeConnexion</class>
+        <class>org.cours.backendejb.entities.Image</class>
+        <class>org.cours.backendejb.entities.Livraison</class>
+        <class>org.cours.backendejb.entities.Lot</class>
+        <class>org.cours.backendejb.entities.ModePayement</class>
+        <class>org.cours.backendejb.entities.MotifRetour</class>
+        <class>org.cours.backendejb.entities.Paiement</class>
+        <class>org.cours.backendejb.entities.PayementSalaire</class>
+        <class>org.cours.backendejb.entities.Penalite</class>
+        <class>org.cours.backendejb.entities.Permission</class>
+        <class>org.cours.backendejb.entities.Personne</class>
+        <class>org.cours.backendejb.entities.Poste</class>
+        <class>org.cours.backendejb.entities.Produit</class>
+        <class>org.cours.backendejb.entities.Profile</class>
+        <class>org.cours.backendejb.entities.Promotion</class>
+        <class>org.cours.backendejb.entities.RapportFinancier</class>
+        <class>org.cours.backendejb.entities.RetourProduit</class>
+        <class>org.cours.backendejb.entities.Role</class>
+        <class>org.cours.backendejb.entities.Salaire</class>
+        <class>org.cours.backendejb.entities.Societe</class>
+        <class>org.cours.backendejb.entities.Stock</class>
+        <class>org.cours.backendejb.entities.Transaction</class>
+        <class>org.cours.backendejb.entities.TypeContrat</class>
+        <class>org.cours.backendejb.entities.TypeVariete</class>
+        <class>org.cours.backendejb.entities.Variete</class>
+        <class>org.cours.backendejb.entities.Varietesalaire</class>
+        <class>org.cours.backendejb.entities.Vente</class>
+    </persistence-unit>
+</persistence>
