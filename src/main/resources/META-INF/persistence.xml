@@ -1,54 +1,128 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <persistence xmlns="https://jakarta.ee/xml/ns/persistence"
              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
-             version="3.2">
-    <persistence-unit name="default">
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd"
+             version="3.1">
+    <persistence-unit name="commercePU" transaction-type="JTA">
+        <jta-data-source>java:openejb/Resource/CommerceDS</jta-data-source>
 
-        <class>org.cours.backendejb.entities.Article</class>
-        <class>org.cours.backendejb.entities.AssoCompteCaisse</class>
-        <class>org.cours.backendejb.entities.AssoReportTransat</class>
-        <class>org.cours.backendejb.entities.Boutique</class>
-        <class>org.cours.backendejb.entities.Caisse</class>
-        <class>org.cours.backendejb.entities.Casquette</class>
-        <class>org.cours.backendejb.entities.Catalogue</class>
-        <class>org.cours.backendejb.entities.CategorieTransaction</class>
-        <class>org.cours.backendejb.entities.Client</class>
-        <class>org.cours.backendejb.entities.Collaborateur</class>
-        <class>org.cours.backendejb.entities.Compte</class>
-        <class>org.cours.backendejb.entities.Conge</class>
-        <class>org.cours.backendejb.entities.ContratTravail</class>
-        <class>org.cours.backendejb.entities.DetailVente</class>
-        <class>org.cours.backendejb.entities.DetailProduit</class>
-        <class>org.cours.backendejb.entities.Employer</class>
-        <class>org.cours.backendejb.entities.Facture</class>
-        <class>org.cours.backendejb.entities.Famille</class>
-        <class>org.cours.backendejb.entities.HistoriqueDeConnexion</class>
-        <class>org.cours.backendejb.entities.Image</class>
-        <class>org.cours.backendejb.entities.Livraison</class>
-        <class>org.cours.backendejb.entities.Lot</class>
-        <class>org.cours.backendejb.entities.ModePayement</class>
-        <class>org.cours.backendejb.entities.MotifRetour</class>
-        <class>org.cours.backendejb.entities.Paiement</class>
-        <class>org.cours.backendejb.entities.PayementSalaire</class>
-        <class>org.cours.backendejb.entities.Penalite</class>
-        <class>org.cours.backendejb.entities.Permission</class>
-        <class>org.cours.backendejb.entities.Personne</class>
-        <class>org.cours.backendejb.entities.Poste</class>
-        <class>org.cours.backendejb.entities.Produit</class>
-        <class>org.cours.backendejb.entities.Profile</class>
-        <class>org.cours.backendejb.entities.Promotion</class>
-        <class>org.cours.backendejb.entities.RapportFinancier</class>
-        <class>org.cours.backendejb.entities.RetourProduit</class>
-        <class>org.cours.backendejb.entities.Role</class>
-        <class>org.cours.backendejb.entities.Salaire</class>
-        <class>org.cours.backendejb.entities.Societe</class>
-        <class>org.cours.backendejb.entities.Stock</class>
-        <class>org.cours.backendejb.entities.Transaction</class>
-        <class>org.cours.backendejb.entities.TypeContrat</class>
-        <class>org.cours.backendejb.entities.TypeVariete</class>
-        <class>org.cours.backendejb.entities.Variete</class>
-        <class>org.cours.backendejb.entities.Varietesalaire</class>
-        <class>org.cours.backendejb.entities.Vente</class>
+        <!-- Liste des classes d'entités -->
+        <class>org.cours.backendejb.entities.inventory.Article</class>
+        <class>org.cours.backendejb.entities.pos.AssoCompteCaisse</class>
+        <class>org.cours.backendejb.entities.finance.AssoReportTransat</class>
+        <class>org.cours.backendejb.entities.pos.Boutique</class>
+        <class>org.cours.backendejb.entities.pos.Caisse</class>
+        <class>org.cours.backendejb.entities.system.Casquette</class>
+        <class>org.cours.backendejb.entities.inventory.Catalogue</class>
+        <class>org.cours.backendejb.entities.finance.CategorieTransaction</class>
+        <class>org.cours.backendejb.entities.system.Client</class>
+        <class>org.cours.backendejb.entities.system.Collaborateur</class>
+        <class>org.cours.backendejb.entities.system.Compte</class>
+        <class>org.cours.backendejb.entities.hr.Conge</class>
+        <class>org.cours.backendejb.entities.hr.ContratTravail</class>
+        <class>org.cours.backendejb.entities.pos.DetailVente</class>
+        <class>org.cours.backendejb.entities.inventory.DetailProduit</class>
+        <class>org.cours.backendejb.entities.hr.Employer</class>
+        <class>org.cours.backendejb.entities.pos.Facture</class>
+        <class>org.cours.backendejb.entities.inventory.Famille</class>
+        <class>org.cours.backendejb.entities.system.HistoriqueDeConnexion</class>
+        <class>org.cours.backendejb.entities.inventory.Image</class>
+        <class>org.cours.backendejb.entities.pos.Livraison</class>
+        <class>org.cours.backendejb.entities.inventory.Lot</class>
+        <class>org.cours.backendejb.entities.pos.ModePayement</class>
+        <class>org.cours.backendejb.entities.pos.MotifRetour</class>
+        <class>org.cours.backendejb.entities.pos.Paiement</class>
+        <class>org.cours.backendejb.entities.hr.PayementSalaire</class>
+        <class>org.cours.backendejb.entities.hr.Penalite</class>
+        <class>org.cours.backendejb.entities.system.Permission</class>
+        <class>org.cours.backendejb.entities.system.Personne</class>
+        <class>org.cours.backendejb.entities.hr.Poste</class>
+        <class>org.cours.backendejb.entities.inventory.Produit</class>
+        <class>org.cours.backendejb.entities.system.Profile</class>
+        <class>org.cours.backendejb.entities.inventory.Promotion</class>
+        <class>org.cours.backendejb.entities.finance.RapportFinancier</class>
+        <class>org.cours.backendejb.entities.pos.RetourProduit</class>
+        <class>org.cours.backendejb.entities.system.Role</class>
+        <class>org.cours.backendejb.entities.hr.Salaire</class>
+        <class>org.cours.backendejb.entities.system.Societe</class>
+        <class>org.cours.backendejb.entities.inventory.Stock</class>
+        <class>org.cours.backendejb.entities.finance.Transaction</class>
+        <class>org.cours.backendejb.entities.hr.TypeContrat</class>
+        <class>org.cours.backendejb.entities.inventory.TypeVariete</class>
+        <class>org.cours.backendejb.entities.inventory.Variete</class>
+        <class>org.cours.backendejb.entities.hr.Varietesalaire</class>
+        <class>org.cours.backendejb.entities.pos.Vente</class>
+
+        <properties>
+            <!-- EclipseLink properties for TomEE Plume -->
+            <property name="eclipselink.target-database" value="PostgreSQL"/>
+            <property name="eclipselink.logging.level" value="FINE"/>
+        </properties>
+    </persistence-unit>
+
+    <persistence-unit name="commercePU-local" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- Liste des classes d'entités -->
+        <class>org.cours.backendejb.entities.inventory.Article</class>
+        <class>org.cours.backendejb.entities.pos.AssoCompteCaisse</class>
+        <class>org.cours.backendejb.entities.finance.AssoReportTransat</class>
+        <class>org.cours.backendejb.entities.pos.Boutique</class>
+        <class>org.cours.backendejb.entities.pos.Caisse</class>
+        <class>org.cours.backendejb.entities.system.Casquette</class>
+        <class>org.cours.backendejb.entities.inventory.Catalogue</class>
+        <class>org.cours.backendejb.entities.finance.CategorieTransaction</class>
+        <class>org.cours.backendejb.entities.system.Client</class>
+        <class>org.cours.backendejb.entities.system.Collaborateur</class>
+        <class>org.cours.backendejb.entities.system.Compte</class>
+        <class>org.cours.backendejb.entities.hr.Conge</class>
+        <class>org.cours.backendejb.entities.hr.ContratTravail</class>
+        <class>org.cours.backendejb.entities.pos.DetailVente</class>
+        <class>org.cours.backendejb.entities.inventory.DetailProduit</class>
+        <class>org.cours.backendejb.entities.hr.Employer</class>
+        <class>org.cours.backendejb.entities.pos.Facture</class>
+        <class>org.cours.backendejb.entities.inventory.Famille</class>
+        <class>org.cours.backendejb.entities.system.HistoriqueDeConnexion</class>
+        <class>org.cours.backendejb.entities.inventory.Image</class>
+        <class>org.cours.backendejb.entities.pos.Livraison</class>
+        <class>org.cours.backendejb.entities.inventory.Lot</class>
+        <class>org.cours.backendejb.entities.pos.ModePayement</class>
+        <class>org.cours.backendejb.entities.pos.MotifRetour</class>
+        <class>org.cours.backendejb.entities.pos.Paiement</class>
+        <class>org.cours.backendejb.entities.hr.PayementSalaire</class>
+        <class>org.cours.backendejb.entities.hr.Penalite</class>
+        <class>org.cours.backendejb.entities.system.Permission</class>
+        <class>org.cours.backendejb.entities.system.Personne</class>
+        <class>org.cours.backendejb.entities.hr.Poste</class>
+        <class>org.cours.backendejb.entities.inventory.Produit</class>
+        <class>org.cours.backendejb.entities.system.Profile</class>
+        <class>org.cours.backendejb.entities.inventory.Promotion</class>
+        <class>org.cours.backendejb.entities.finance.RapportFinancier</class>
+        <class>org.cours.backendejb.entities.pos.RetourProduit</class>
+        <class>org.cours.backendejb.entities.system.Role</class>
+        <class>org.cours.backendejb.entities.hr.Salaire</class>
+        <class>org.cours.backendejb.entities.system.Societe</class>
+        <class>org.cours.backendejb.entities.inventory.Stock</class>
+        <class>org.cours.backendejb.entities.finance.Transaction</class>
+        <class>org.cours.backendejb.entities.hr.TypeContrat</class>
+        <class>org.cours.backendejb.entities.inventory.TypeVariete</class>
+        <class>org.cours.backendejb.entities.inventory.Variete</class>
+        <class>org.cours.backendejb.entities.hr.Varietesalaire</class>
+        <class>org.cours.backendejb.entities.pos.Vente</class>
+
+        <properties>
+            <!-- Configuration PostgreSQL locale -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/commerce"/>
+            <property name="jakarta.persistence.jdbc.user" value="postgres"/>
+            <property name="jakarta.persistence.jdbc.password" value="123456"/>
+
+            <!-- Propriétés Hibernate -->
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+            <property name="hibernate.hbm2ddl.auto" value="none"/>
+            <property name="hibernate.show_sql" value="false"/>
+            <property name="hibernate.format_sql" value="true"/>
+            <property name="hibernate.connection.pool_size" value="10"/>
+        </properties>
     </persistence-unit>
 </persistence>

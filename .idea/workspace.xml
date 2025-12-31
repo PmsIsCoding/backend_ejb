@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e72f5e32-1255-4668-bfd6-9f19d2617cb1" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jpa.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Article.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Article.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/AssoCompteCaisse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/AssoCompteCaisse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/AssoCompteCaisseId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/AssoCompteCaisseId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/AssoReportTransat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/finance/AssoReportTransat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/AssoReportTransatId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/finance/AssoReportTransatId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Boutique.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/Boutique.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Caisse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/Caisse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Casquette.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Casquette.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Catalogue.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Catalogue.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/CategorieTransaction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/finance/CategorieTransaction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Client.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Client.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/ClientId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/ClientId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Collaborateur.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Collaborateur.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/CollaborateurId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/CollaborateurId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Compte.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Compte.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Conge.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/Conge.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/ContratTravail.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/ContratTravail.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/DetailProduit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/DetailProduit.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/DetailVente.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/DetailVente.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/DetailVenteId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/DetailVenteId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Employer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/Employer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/EmployerId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/EmployerId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Facture.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/Facture.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Famille.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Famille.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/HistoriqueDeConnexion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/HistoriqueDeConnexion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Image.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Image.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Livraison.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/Livraison.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Lot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Lot.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/ModePayement.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/ModePayement.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/MotifRetour.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/MotifRetour.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Paiement.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/Paiement.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/PayementSalaire.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/PayementSalaire.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Penalite.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/Penalite.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Permission.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Permission.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Personne.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Personne.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Poste.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/Poste.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Produit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Produit.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Profile.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Profile.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Promotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Promotion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/RapportFinancier.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/finance/RapportFinancier.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/RetourProduit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/RetourProduit.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Role.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Role.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Salaire.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/Salaire.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Societe.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/system/Societe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Stock.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Stock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Transaction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/finance/Transaction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/TypeContrat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/TypeContrat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/TypeVariete.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/TypeVariete.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Variete.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/inventory/Variete.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Varietesalaire.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/hr/Varietesalaire.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/Vente.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/cours/backendejb/entities/pos/Vente.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.jsp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="35QcpAiNkd8nFBhT8SsmOr3cmY0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="TomEE 10.1.39" type="TomeeConfiguration" factoryName="Local" APPLICATION_SERVER_NAME="TomEE 10.1.39" ALTERNATIVE_JRE_ENABLED="false" nameIsGenerated="true">
+      <option name="UPDATING_POLICY" value="restart-server" />
+      <deployment>
+        <artifact name="backendEJB:war">
+          <settings>
+            <option name="CONTEXT_PATH" value="/backendEJB_war" />
+          </settings>
+        </artifact>
+      </deployment>
+      <server-settings>
+        <option name="BASE_DIRECTORY_NAME" value="37842ec5-199b-4b7f-98ba-5e2267ed150c" />
+      </server-settings>
+      <predefined_log_file enabled="true" id="Tomcat" />
+      <predefined_log_file enabled="true" id="Tomcat Catalina" />
+      <predefined_log_file id="Tomcat Manager" />
+      <predefined_log_file id="Tomcat Host Manager" />
+      <predefined_log_file id="Tomcat Localhost Access" />
+      <RunnerSettings RunnerId="Debug">
+        <option name="DEBUG_PORT" value="63172" />
+      </RunnerSettings>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Cover">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Debug">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Profile">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Run">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <method v="2">
+        <option name="Make" enabled="true" />
+        <option name="BuildArtifacts" enabled="true">
+          <artifact name="backendEJB:war" />
+        </option>
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.26053.27" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.26053.27" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e72f5e32-1255-4668-bfd6-9f19d2617cb1" name="Changes" comment="" />
+      <created>1763045922775</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763045922775</updated>
+      <workItem from="1763045927026" duration="8981000" />
+      <workItem from="1763124795550" duration="6626000" />
+      <workItem from="1763278745384" duration="34505000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
